@@ -1,0 +1,9 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Setup (install + build)", "type": "npm", "script": "setup", "problemMatcher": [] },
+    { "label": "Jalankan aplikasi", "type": "npm", "script": "start", "problemMatcher": [] },
+    { "label": "Mode pengembangan", "type": "npm", "script": "dev", "problemMatcher": [] },
+    { "label": "Jalankan pengujian", "type": "npm", "script": "test", "problemMatcher": [] }
+  ]
+}
